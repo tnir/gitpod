@@ -4,7 +4,7 @@
   "description": "CLI tools used across the monorepo",
   "dependencies": {
     "@anthropic-ai/claude-code": "^2.0.57",
-    "bun": "^1.2.16",
+    "bun": "^1.3.5",
     "node-gyp": "^11.5.0",
     "npm": "^11.21.1",
     "pnpm": "^9.15.0",
